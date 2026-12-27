@@ -1,0 +1,1 @@
+.venv/bin/python -m colornet.analyze  6.66s user 1.46s system 18% cpu 43.539 total

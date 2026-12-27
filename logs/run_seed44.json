@@ -1,0 +1,10 @@
+{
+  "seed": 44,
+  "best_epoch": 25,
+  "best_val_loss": 0.04894747957587242,
+  "best_val_acc": 0.9858333468437195,
+  "seconds": 101.4510428905487,
+  "device": "mps",
+  "torch": "2.16.0",
+  "platform": "macOS-27.2.1-arm64-arm-64bit"
+}

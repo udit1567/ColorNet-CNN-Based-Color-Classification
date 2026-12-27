@@ -1,0 +1,2 @@
+{42: 0.9800000190734863, 43: 0.98416668176651, 44: 0.9833333492279053, 45: 0.98416668176651, 46: 0.9833333492279053} {'mean': 0.9830000162124634, 'std': 0.0017280351314596823} {'Mean RGB + logistic regression': 0.38666666666666666, 'RGB histogram + logistic regression': 0.7916666666666666, 'RGB histogram + random forest': 0.8958333333333334}
+.venv/bin/python -m colornet.evaluate  12.75s user 1.68s system 84% cpu 17.090 total
